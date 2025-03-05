@@ -24,10 +24,10 @@ Enables / Disables Notifications.
 
 ## VPN and PPPoE Connections
 
-PPPoE (Point-to-Point Protocol over Ethernet) is a network protocol that combines Point-to-Point Protocol (PPP) with Ethernet protocol which is the standard for local area networks (LAN). This combination allows multiple users in a LAN to connect to the internet through a shared modem or router, while maintaining individual connections with unique authentication credentials.
-
 Enables / Disables VPN and PPPoE connection capabilities on Windows.
 VPNs may still not work, try using OpenVPN protocol rather than Wireguard.
+
+PPPoE (Point-to-Point Protocol over Ethernet) is a network protocol that combines Point-to-Point Protocol (PPP) with Ethernet protocol which is the standard for local area networks (LAN). This combination allows multiple users in a LAN to connect to the internet through a shared modem or router, while maintaining individual connections with unique authentication credentials.
 
 ## Wifi
 
