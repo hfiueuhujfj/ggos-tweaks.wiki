@@ -4,9 +4,7 @@ I have compiled all of the GGOS tweaks into one batch file acting like a multi t
 
 # Explanations
 
-## Main Tweaks
-
-### [Main Tweaks](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#main-tweaks)
+## [Main Tweaks](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#main-tweaks)
 
 * Printing
 * Lanman Workstation
@@ -19,4 +17,18 @@ I have compiled all of the GGOS tweaks into one batch file acting like a multi t
 * Enable / Disable All
 * GGOS Defaults
 
-## Optional Tweaks
+## [Optional Tweaks](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#optional-tweaks)
+
+* Boot Menu Policy
+* Synthetic Timers
+* TscSyncPolicy
+* GPU Preemption
+* Large System Cache
+* MMCSS
+* Network Autotuning
+* Power Throttling
+* Taskbar Previews
+* Remove Powerplans from Context Menu
+* Remove Run with Priority from Context Menu
+* Restore Default Alt-Tab Behaviour
+* Restore GGOS Default Theme
