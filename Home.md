@@ -16,6 +16,7 @@ Lanman Workstation is a service that allows the computer to connect with other n
 ## Bluetooth
 
 Enables / Disables Bluetooth functionality.
+
 Wireless mice / keyboards / controllers require this to be enabled.
 
 ## Notifications
@@ -25,6 +26,7 @@ Enables / Disables Notifications.
 ## VPN and PPPoE Connections
 
 Enables / Disables VPN and PPPoE connection capabilities on Windows.
+
 VPNs may still not work, try using OpenVPN protocol rather than Wireguard.
 
 PPPoE (Point-to-Point Protocol over Ethernet) is a network protocol that combines Point-to-Point Protocol (PPP) with Ethernet protocol which is the standard for local area networks (LAN). This combination allows multiple users in a LAN to connect to the internet through a shared modem or router, while maintaining individual connections with unique authentication credentials.
@@ -32,6 +34,7 @@ PPPoE (Point-to-Point Protocol over Ethernet) is a network protocol that combine
 ## Wifi
 
 Enables / Disables Wifi functionality.
+
 Does not impact ethernet connections.
 
 ## Gamebar
@@ -41,12 +44,15 @@ Enables / Disables Xbox Gamebar on Windows.
 ## User Account Control (UAC)
 
 Enables / Disables User Account Control.
+
 Disabling UAC will cause every program to always run as ADMINISTRATOR without prompting the user.
+
 UAC is enabled by default on Windows, enabling this will prompt the user when running programs as ADMINISTRATOR.
 
 ## Enable / Disable All
 
 Enables / Disables all tweaks in this section. 
+
 Does not include GGOS defaults.
 
 ## GGOS Defaults
@@ -58,6 +64,7 @@ Applies GGOS default tweaks including GGOS default theme.
 ## Boot Menu Policy
 
 Applies Standard / Legacy Boot Menu Policies.
+
 Boot menu policy is what determines the style of boot menu presented during system startup.
 
 The standard boot menu policy is the default system startup style for Windows version 8, 10, and 11. It features a graphical interface with mouse and touch support, providing a more user friendly experience.
@@ -66,6 +73,7 @@ The legacy boot menu policy is the default system startup style for Windows 7. I
 ## Synthetic Timers 
 
 Enables Synthetic Timers and Disables UsePlatformTick.
+
 Disables Synthetic Timers and Enables UsePlatformTick.
 
 UsePlatformTick determines whether the system uses the platform's hardware timer as the basis for its system timer, disabling Synthetic Timers. Adjusting this setting can influence system performance and input responsiveness. For instance, enabling useplatformtick (Disabling Synthetic Timers) forces the system to rely on the platform clock, which can lead to more accurate timing resolution and potentially enhance input responsiveness. 
