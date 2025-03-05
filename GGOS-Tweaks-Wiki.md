@@ -6,16 +6,16 @@ I have compiled all of the GGOS tweaks into one batch file acting like a multi t
 
 ## [Main Tweaks](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#main-tweaks)
 
-* Printing
-* Lanman Workstation
-* Bluetooth
-* Notifications
-* VPN and PPPoE Connections
-* Wifi
-* Gamebar
-* User Account Control (UAC)
-* Enable / Disable All
-* GGOS Defaults
+* [Printing](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#printing)
+* [Lanman Workstation](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#lanman-workstation)
+* [Bluetooth](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#bluetooth)
+* [Notifications](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#notifications)
+* [VPN and PPPoE Connections](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#vpn-and-pppoe-connections)
+* [Wifi](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#wifi)
+* [Gamebar](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#gamebar)
+* [User Account Control (UAC)](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#user-account-control-uac)
+* [Enable / Disable All](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#enable--disable-all)
+* [GGOS Defaults](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#ggos-defaults)
 
 ## [Optional Tweaks](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#optional-tweaks)
 
