@@ -4,7 +4,7 @@ I have compiled all of the GGOS tweaks into one batch file acting like a multi t
 
 # Explanations
 
-## [Main Tweaks](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#main-tweaks)
+## Main Tweaks
 
 * [Printing](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#printing)
 * [Lanman Workstation](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#lanman-workstation)
@@ -17,7 +17,7 @@ I have compiled all of the GGOS tweaks into one batch file acting like a multi t
 * [Enable / Disable All](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#enable--disable-all)
 * [GGOS Defaults](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#ggos-defaults)
 
-## [Optional Tweaks](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#optional-tweaks)
+## Optional Tweaks
 
 * [Boot Menu Policy](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#boot-menu-policy)
 * [Synthetic Timers](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#synthetic-timers)
