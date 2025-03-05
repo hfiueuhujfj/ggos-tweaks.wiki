@@ -19,16 +19,16 @@ I have compiled all of the GGOS tweaks into one batch file acting like a multi t
 
 ## [Optional Tweaks](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#optional-tweaks)
 
-* Boot Menu Policy
-* Synthetic Timers
-* TscSyncPolicy
-* GPU Preemption
-* Large System Cache
-* MMCSS
-* Network Autotuning
-* Power Throttling
-* Taskbar Previews
-* Remove Powerplans from Context Menu
-* Remove Run with Priority from Context Menu
-* Restore Default Alt-Tab Behaviour
-* Restore GGOS Default Theme
+* [Boot Menu Policy](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#boot-menu-policy)
+* [Synthetic Timers](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#synthetic-timers)
+* [TscSyncPolicy](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#tscsyncpolicy)
+* [GPU Preemption](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#gpu-preemption)
+* [Large System Cache](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#large-system-cache)
+* [MMCSS](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#mmcss)
+* [Network Autotuning](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#network-autotuning)
+* [Power Throttling](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#power-throttling)
+* [Taskbar Previews](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#taskbar-previews)
+* [Remove Powerplans from Context Menu](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#remove-powerplans-from-context-menu)
+* [Remove Run with Priority from Context Menu](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#remove-run-with-priority-from-context-menu)
+* [Restore Default Alt-Tab Behaviour](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#restore-default-alt-tab-behaviour)
+* [Restore GGOS Default Theme](https://github.com/hfiueuhujfj/ggos-tweaks/wiki/Tweaks#restore-default-ggos-theme)
